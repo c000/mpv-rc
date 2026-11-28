@@ -99,7 +99,7 @@ impl Command {
 
                 for (i, a) in &mut self.cmds[..self.len].iter_mut().enumerate() {
                     ui.horizontal(|ui| {
-                        ui.label(format! {"{}:",i});
+                        ui.label(format!("{i}:"));
                         ui.centered_and_justified(|ui| {
                             let e = egui::TextEdit::singleline(a)
                                 .hint_text("CTRL+I to add / CTRL+O to del")
